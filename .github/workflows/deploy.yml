@@ -13,7 +13,7 @@ jobs:
       - name: Simulate QA Deployment
         run: |
           echo "Deploying to QA..."
-          sleep 30
+          sleep 5
           echo "QA deployment complete!"
 
   deploy-prod:
@@ -25,5 +25,5 @@ jobs:
       - name: Simulate Production Deployment
         run: |
           echo "Deploying to Production..."
-          sleep 30
+          sleep 5
           echo "Production deployment complete!"
