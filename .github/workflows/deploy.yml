@@ -13,7 +13,7 @@ jobs:
       - name: Simulate QA Deployment
         run: |
           echo "Deploying to QA..."
-          sleep 5
+          sleep 1
           echo "QA deployment complete!"
 
   deploy-prod:
